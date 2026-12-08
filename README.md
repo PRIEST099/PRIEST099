@@ -10,7 +10,7 @@
   <a href="https://devpost.com/ahadic044"><img src="https://img.shields.io/badge/Devpost-hackathons-003E54?style=flat-square&logo=devpost&logoColor=white" alt="Devpost"></a>
 </p>
 
-I'm a software engineer in Kigali who has been building **production systems for Rwandan businesses since 2022**, alongside a degree in Electrical Power Engineering at the University of Rwanda. I founded **Pluraloop Technologies**, an ICT consultancy for local businesses, and I spend my weekends at hackathons building AI agents and MCP servers that ship with a live link, a demo video and a lot of tests.
+I'm a software engineer in Kigali who has been building **production systems for Rwandan businesses since 2022**, alongside a degree in Electrical Power Engineering at the University of Rwanda. I founded **Pluraloop Technologies**, an ICT consultancy for local businesses, and I spend my weekends at hackathons building AI agents and MCP servers that ship with a live link, a demo video and a test suite that proves they work.
 
 - 🏆 Solo winner, **Best Assisted Agent** at GitLab's Transcend Hackathon (783 projects)
 - 🎓 Mastercard Foundation Scholar · ALX Software Engineering graduate
@@ -18,6 +18,21 @@ I'm a software engineer in Kigali who has been building **production systems for
 - ⚡ Working where software meets Africa's **energy and commerce** sectors
 
 ---
+
+## 🧪 Testing & quality
+
+I treat "it works" as a claim that needs proof. My projects ship with automated test suites, CI quality gates and results measured against a fixed test set, and several of them are testing tools in their own right.
+
+| | |
+|---|---|
+| **Large automated suites** | 1,127 tests ([The Advocate](https://github.com/PRIEST099/the-advocate)), 974 ([Service Receipt](https://github.com/PRIEST099/service-receipt)), 3,300+ web tests plus XCTest unit and UI tests on iOS ([Strangers' Eyes](https://github.com/PRIEST099/strangers-eyes)) |
+| **Property-based testing** | fast-check with Vitest, throwing generated inputs at business rules in both Atlassian Forge apps and in THE UNSEEN |
+| **Test tools I built** | [Shakedown](https://github.com/PRIEST099/shakedown): a chaos-customer test harness for PayPal checkouts that runs in CI so a regression can't slip back in · [Countertop](https://github.com/PRIEST099/countertop): a simulator for testing MCP servers · [town-crier-fieldkit](https://github.com/PRIEST099/town-crier-fieldkit): a field test kit for real phones |
+| **Accessibility testing** | [THE UNSEEN](https://github.com/PRIEST099/unseen): axe-core, Playwright and a real keyboard walk, with every finding mapped to a WCAG 2.2 criterion · [Night Shift](https://github.com/PRIEST099/night-shift) re-checks each fix before keeping it |
+| **Evaluation design** | Aftermath: blind evaluation, 16 of 17 jobs exact, precision 1.0 · Strangers' Eyes: pre-registered, held-out tests on 40 frozen photos |
+| **Tests upstream** | [paypal/agent-toolkit#108](https://github.com/paypal/agent-toolkit/pull/108) adds the package's first Jest tests |
+
+**Testing tools:** Vitest · Jest · pytest · fast-check · Playwright · axe-core · XCTest · GitHub Actions · GitLab CI/CD
 
 ## 🏆 Awards
 
