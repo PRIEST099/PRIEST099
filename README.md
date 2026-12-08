@@ -8,7 +8,6 @@
   <a href="https://linkedin.com/in/cyizereahadi"><img src="https://img.shields.io/badge/LinkedIn-cyizereahadi-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:cyizereahadi@gmail.com"><img src="https://img.shields.io/badge/Email-get%20in%20touch-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://devpost.com/ahadic044"><img src="https://img.shields.io/badge/Devpost-hackathons-003E54?style=flat-square&logo=devpost&logoColor=white" alt="Devpost"></a>
-  <a href="https://x.com/a_had_i_"><img src="https://img.shields.io/badge/X-@a__had__i__-000000?style=flat-square&logo=x&logoColor=white" alt="X"></a>
   <img src="https://komarev.com/ghpvc/?username=priest099&label=profile%20views&color=4f46e5&style=flat-square" alt="Profile views">
 </p>
 
