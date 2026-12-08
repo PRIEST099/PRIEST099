@@ -8,7 +8,6 @@
   <a href="https://linkedin.com/in/cyizereahadi"><img src="https://img.shields.io/badge/LinkedIn-cyizereahadi-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:cyizereahadi@gmail.com"><img src="https://img.shields.io/badge/Email-get%20in%20touch-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://devpost.com/ahadic044"><img src="https://img.shields.io/badge/Devpost-hackathons-003E54?style=flat-square&logo=devpost&logoColor=white" alt="Devpost"></a>
-  <img src="https://komarev.com/ghpvc/?username=priest099&label=profile%20views&color=4f46e5&style=flat-square" alt="Profile views">
 </p>
 
 I'm a software engineer in Kigali who has been building **production systems for Rwandan businesses since 2022**, alongside a degree in Electrical Power Engineering at the University of Rwanda. I founded **Pluraloop Technologies**, an ICT consultancy for local businesses, and I spend my weekends at hackathons building AI agents and MCP servers that ship with a live link, a demo video and a lot of tests.
